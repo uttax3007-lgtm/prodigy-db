@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "configurePresets": [{
+    "name": "default",
+    "displayName": "Prodigy DB (Debug)",
+    "generator": "Ninja",
+    "binaryDir": "${sourceDir}/build",
+    "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+  }]
+}
